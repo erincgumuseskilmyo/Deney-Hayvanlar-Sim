@@ -1,0 +1,20 @@
+{
+  "name": "Laboratuvar Hayvanları Yetiştirme Birimi",
+  "short_name": "Deney Hayvanları",
+  "description": "Laboratuvar hayvanları yetiştirme ve etik kurul yönetimi eğitici 3B simülasyonu.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef1f5",
+  "theme_color": "#eef1f5",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%234a7fb5'/%3E%3Ctext x='96' y='132' text-anchor='middle' font-size='112'%3E%F0%9F%90%AD%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
